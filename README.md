@@ -50,6 +50,10 @@ Skill 会自动抓取并生成 Markdown 格式的新闻日报，直接输出到�
 
 编辑 `SKILL.md` 中的 `信息源` 部分来调整新闻来源范围。
 
+## 致谢
+
+输出格式设计受 [Horizon](https://github.com/Thysrael/Horizon) 启发，一个优秀的 AI 驱动的开源新闻聚合系统。
+
 ## 许可证
 
 MIT
