@@ -2,6 +2,16 @@
 
 Horizon Summary 风格科技/AI新闻日报生成器 —— 适用于 Claude Code / opencode / Copilot CLI 等 AI 编程助手的 skill 插件。
 
+## 效果预览
+
+### 目录索引
+
+![目录索引](assets/screenshots/index.png)
+
+### 正文详情
+
+![正文详情](assets/screenshots/article.png)
+
 ## 功能
 
 - 每日 20-30 条科技/AI 新闻聚合，高信息密度
